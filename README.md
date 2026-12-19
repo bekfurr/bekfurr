@@ -39,7 +39,7 @@
 </td>
 <td width="42%" valign="top">
 <h3><a href="https://github.com/bekfurr/wininjector">wininjector</a></h3>
-<p>A selected public project.</p>
+<p>CLEAR-ROOM HTTP INJECTOR WINDOWS ALTERNATIVE</p>
 <p><a href="https://github.com/bekfurr/wininjector">Read the repository →</a></p>
 </td>
 </tr>
@@ -48,7 +48,7 @@
 <table width="100%">
 <tr>
 <td width="33%" valign="top"><h3><a href="https://github.com/bekfurr/ATTENDANCE-PROGRAMM">ATTENDANCE-PROGRAMM</a></h3><p>PEOPLE ATTENDANCE WITH FACE DETECTION</p><p><sub>Python · ⭐ 1 · 🍴 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/bekfurr/cxr_medic">cxr_medic</a></h3><p>A selected public project.</p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/bekfurr/cxr_medic">cxr_medic</a></h3><p>CHEST X-RAY PREDICTOR AGENT V2</p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/bekfurr/CHPP-CHEST-PNEUMONIYA-PREDICTOR">CHPP-CHEST-PNEUMONIYA-PREDICTOR</a></h3><p>A selected public project.</p><p><sub>Jupyter Notebook · ⭐ 1</sub></p></td>
 </tr>
 </table>
