@@ -33,24 +33,23 @@
 <tr>
 <td width="58%" valign="top">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=bekfurr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F160200088%3Fu%3Da94e99341e486a21b0f786ff3d4e4fd354caf73d%26v%3D4&repos=bekfurr%2FATTENDANCE-PROGRAMM%2Cbekfurr%2FCHEST-PNEUMONIA-CHECKER-UI%2Cbekfurr%2FCHPP-CHEST-PNEUMONIYA-PREDICTOR%2Cbekfurr%2FFACE_AUTHENTICATION&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=bekfurr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F160200088%3Fu%3Da94e99341e486a21b0f786ff3d4e4fd354caf73d%26v%3D4&repos=bekfurr%2FATTENDANCE-PROGRAMM%2Cbekfurr%2FCHEST-PNEUMONIA-CHECKER-UI%2Cbekfurr%2FCHPP-CHEST-PNEUMONIYA-PREDICTOR%2Cbekfurr%2FFACE_AUTHENTICATION&v=recruiter-projects-1&mode=dark" width="100%" alt="Shamsiddin Kamoliddinov selected projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=bekfurr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F160200088%3Fu%3Da94e99341e486a21b0f786ff3d4e4fd354caf73d%26v%3D4&repos=bekfurr%2Fwininjector%2Cbekfurr%2FATTENDANCE-PROGRAMM%2Cbekfurr%2Fcxr_medic%2Cbekfurr%2FCHPP-CHEST-PNEUMONIYA-PREDICTOR&v=recruiter-projects-2&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=bekfurr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F160200088%3Fu%3Da94e99341e486a21b0f786ff3d4e4fd354caf73d%26v%3D4&repos=bekfurr%2Fwininjector%2Cbekfurr%2FATTENDANCE-PROGRAMM%2Cbekfurr%2Fcxr_medic%2Cbekfurr%2FCHPP-CHEST-PNEUMONIYA-PREDICTOR&v=recruiter-projects-2&mode=dark" width="100%" alt="Shamsiddin Kamoliddinov selected projects" />
 </picture>
 </td>
 <td width="42%" valign="top">
-<h3><a href="https://github.com/bekfurr/ATTENDANCE-PROGRAMM">ATTENDANCE-PROGRAMM</a></h3>
-<p>PEOPLE ATTENDANCE WITH FACE DETECTION</p>
-<p><sub>Python · ⭐ 1 · 🍴 1</sub></p>
-<p><a href="https://github.com/bekfurr/ATTENDANCE-PROGRAMM">Read the repository →</a></p>
+<h3><a href="https://github.com/bekfurr/wininjector">wininjector</a></h3>
+<p>A selected public project.</p>
+<p><a href="https://github.com/bekfurr/wininjector">Read the repository →</a></p>
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/bekfurr/CHEST-PNEUMONIA-CHECKER-UI">CHEST-PNEUMONIA-CHECKER-UI</a></h3><p>CHEST PNEUMONIA DETECTOR UI VERSION</p><p><sub>Python · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/bekfurr/ATTENDANCE-PROGRAMM">ATTENDANCE-PROGRAMM</a></h3><p>PEOPLE ATTENDANCE WITH FACE DETECTION</p><p><sub>Python · ⭐ 1 · 🍴 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/bekfurr/cxr_medic">cxr_medic</a></h3><p>A selected public project.</p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/bekfurr/CHPP-CHEST-PNEUMONIYA-PREDICTOR">CHPP-CHEST-PNEUMONIYA-PREDICTOR</a></h3><p>A selected public project.</p><p><sub>Jupyter Notebook · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/bekfurr/FACE_AUTHENTICATION">FACE_AUTHENTICATION</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 1</sub></p></td>
 </tr>
 </table>
 
