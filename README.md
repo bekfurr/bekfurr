@@ -49,7 +49,7 @@
 <tr>
 <td width="33%" valign="top"><h3><a href="https://github.com/bekfurr/ATTENDANCE-PROGRAMM">ATTENDANCE-PROGRAMM</a></h3><p>PEOPLE ATTENDANCE WITH FACE DETECTION</p><p><sub>Python · ⭐ 1 · 🍴 1</sub></p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/bekfurr/cxr_medic">cxr_medic</a></h3><p>CHEST X-RAY PREDICTOR AGENT V2</p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/bekfurr/CHPP-CHEST-PNEUMONIYA-PREDICTOR">CHPP-CHEST-PNEUMONIYA-PREDICTOR</a></h3><p>A selected public project.</p><p><sub>Jupyter Notebook · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/bekfurr/CHPP-CHEST-PNEUMONIYA-PREDICTOR">CHPP-CHEST-PNEUMONIYA-PREDICTOR</a></h3><p>CHEST X-RAY PREDICTOR AGENT V1</p><p><sub>Jupyter Notebook · ⭐ 1</sub></p></td>
 </tr>
 </table>
 
